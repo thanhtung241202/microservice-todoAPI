@@ -1,0 +1,4 @@
+Viết một microservice Node.js dùng Express + MongoDB, cho phép:
+Thêm công việc mới (POST /api/todos)
+Lấy danh sách công việc (GET /api/todos)
+Xóa công việc theo ID (DELETE /api/todos/:id)
